@@ -1,0 +1,124 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+header {
+    background: #c0392b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    flex: 1 1 450px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #c0392b;
+    margin-bottom: 15px;
+    font-size: 1.25rem;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #eee;
+    margin: 20px 0;
+}
+
+form input, form select, form textarea, .filter-box input, .filter-box select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 0.95rem;
+}
+
+form textarea {
+    resize: vertical;
+    height: 80px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+}
+
+.btn-primary { background-color: #27ae60; width: 100%; }
+.btn-primary:hover { background-color: #219150; }
+
+.btn-danger { background-color: #e74c3c; width: 100%; }
+.btn-danger:hover { background-color: #c0392b; }
+
+.btn-secondary { background-color: #2980b9; width: 100%; }
+.btn-secondary:hover { background-color: #1f6391; }
+
+.btn-action {
+    background-color: #7f8c8d;
+    font-size: 0.8rem;
+    padding: 5px 10px;
+    margin-top: 8px;
+}
+
+.filter-box {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+.list-container {
+    list-style: none;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.item-card {
+    background: #f9f9f9;
+    border-left: 4px solid #c0392b;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+.badge {
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 0.75rem;
+    color: white;
+    font-weight: bold;
+}
+
+.badge-active { background-color: #e67e22; }
+.badge-fulfilled { background-color: #27ae60; }
+.badge-cancelled { background-color: #7f8c8d; }
